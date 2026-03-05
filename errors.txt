@@ -1,0 +1,10 @@
+﻿I'm sorry, but errors were detected in your script. Please correct the
+errors listed below, and try again.
+
+
+File "game/script.rpy", line 1: expected statement.
+    ﻿define r = Character("Ralof", color="#42bcf5")
+            ^
+
+Ren'Py Version: Ren'Py 8.5.2.26010301
+Thu Mar  5 20:03:38 2026
